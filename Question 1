@@ -1,0 +1,26 @@
+print("    ")
+print("    ")
+print("Qn(1) Laptop Installment Plan")
+print("    ")
+# Store total price
+t_price = 1200000
+
+# Store deposit
+dep = 300000
+
+# Number of months
+months = 6
+
+# Calculate remaining balance
+remaining_balance = t_price - dep
+
+# Calculate monthly installment
+monthly_installment = remaining_balance / months
+
+# Display results
+print("Total Price:", t_price,)
+print("Deposit:", dep,)
+print("- Remaining Balance:", remaining_balance,)
+print("- Monthly Installment:", monthly_installment,)
+print("    ")
+print("    ")
